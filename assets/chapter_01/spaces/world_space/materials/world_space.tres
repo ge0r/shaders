@@ -1,9 +1,0 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://c4djkxrilxcdd"]
-
-[ext_resource type="Shader" uid="uid://dfxbmdumlq4yl" path="res://assets/chapter_01/spaces/world_space/materials/shaders/world_space.gdshader" id="1_vlgpx"]
-[ext_resource type="Texture2D" uid="uid://dycmbhmqrft6t" path="res://assets/chapter_01/spaces/world_space/textures/tree_tex.jpg" id="2_q6our"]
-
-[resource]
-render_priority = 0
-shader = ExtResource("1_vlgpx")
-shader_parameter/_MainTex = ExtResource("2_q6our")
