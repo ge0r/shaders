@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://djo0koct0ykk4"]
+
+[ext_resource type="ArrayMesh" uid="uid://deiqfeum7pah4" path="res://assets/chapter_01/spaces/world_space/meshes/tree.tres" id="1_nnvrw"]
+[ext_resource type="Material" uid="uid://c4djkxrilxcdd" path="res://assets/chapter_01/spaces/world_space/materials/world_space.tres" id="2_gvmkm"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_nnvrw")
+surface_material_override/0 = ExtResource("2_gvmkm")

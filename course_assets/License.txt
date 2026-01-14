@@ -1,0 +1,31 @@
+	
+
+	Jettelly Godot Course.
+	
+	Created and distributed by Jettelly Inc. (www.jettelly.com)
+	Version : Godot Engine v4.5
+	
+	Date : 2024-12-27 free sample
+	Date : 2025-04-02 (update) world space
+	Date : 2025-04-26 (update) tangent space
+	Date : 2025-05-30 (update) matrices and lambertian model
+	Date : 2025-07-10 (update) fresnel, blinn-phong, and anisotropy
+	Date : 2025-08-12 (update) procedural 2D shapes
+	Date : 2025-09-20 (update) vertex transformation and animation, nomral map, hemisphere
+	Date : 2025-10-19 (update) matrix rotation and quaternions
+	Date : 2025-11-26 (update) transparency based distance
+	Date : 2025-12-22 (update) 3D textures and ray marching
+	Date : 2026-01-07 (update) stencil buffer
+
+		---
+	
+	License : ATTRIBUTION-NONCOMMERCIAL 4.0 INTERNATIONAL [CC BY-NC 4.0] 
+	https://creativecommons.org/licenses/by-nc/4.0/ 
+
+		---	
+
+	• https://jettelly.com/
+	• https://www.linkedin.com/company/jettelly
+	• https://x.com/ushadersbible
+	• https://x.com/jettelly
+	
